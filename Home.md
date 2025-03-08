@@ -24,7 +24,7 @@ Evening
 
 # Business Requirement
 
-We create a software that helps Clara to keep track of her pet's necessities.
+We create a software that helps the user to keep track of their pet's appointments, supplies, and medical records.
 
 # Use Cases
 
