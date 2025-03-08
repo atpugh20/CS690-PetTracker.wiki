@@ -78,7 +78,7 @@ Functional Requirements
 * [FR4: The system will save the data gathered into a text file](https://github.com/atpugh20/CS690-PetTracker/issues/4)
 
 Nonfunctional Requirements
-* NFR4: Data added should only be accessible to authorized users
+* [NFR4: Data added should only be accessible to authorized users](https://github.com/atpugh20/CS690-PetTracker/issues/12)
 * NFR9: The system should allow for unlimited appointments per pet
 * NFR10: The system should allow for multiple appointments per day
 
@@ -92,7 +92,7 @@ Functional Requirements
 * [FR4: The system will save the data gathered into a text file](https://github.com/atpugh20/CS690-PetTracker/issues/4)
 
 Nonfunctional Requirements
-* NFR4: Data added should only be accessible to authorized users
+* [NFR4: Data added should only be accessible to authorized users](https://github.com/atpugh20/CS690-PetTracker/issues/12)
 * NFR11: The location of the supply should be short and detailed, to ensure easy access
 
 ### UC6: Log the pet's medical records
@@ -105,7 +105,7 @@ Functional Requirements
 * [FR4: The system will save the data gathered into a text file](https://github.com/atpugh20/CS690-PetTracker/issues/4)
 
 Nonfunctional Requirements
-* NFR4: Data added should only be accessible to authorized users
+* [NFR4: Data added should only be accessible to authorized users](https://github.com/atpugh20/CS690-PetTracker/issues/12)
 * NFR12: Retrieving medical records should not take longer than 2 seconds
 * NFR13: Data should be stored accurately without duplication or loss
 
