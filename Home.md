@@ -24,7 +24,7 @@ Evening
 
 # Business Requirement
 
-We create a software that helps the user to keep track of their pet's appointments, supplies, and medical records.
+We create a software that helps the user to keep track of their pet's necessities.
 
 # Use Cases
 
