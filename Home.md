@@ -31,7 +31,7 @@ We create a software that helps Clara to keep track of her pet's necessities.
 ### UC1: Create account
 
 Functional Requirements
-* FR1: User shall select "Create Account"
+* [FR1: User shall select "Create Account"] (https://github.com/atpugh20/CS690-PetTracker/issues/1)
 * FR2: User shall enter the data related to the new account
 * FR3: The data for the account will be username and password
 * FR4: The system will save the data gathered into a text file
@@ -74,7 +74,7 @@ Functional Requirements
 * FR5:  User shall log in to the system
 * FR12: User shall select "Add Appointment"
 * FR13: User shall enter the data about the appointments
-* FR14: The data for the appointments will be the pet, the date, the location, the appointment type, the appointment description
+* FR14: The data for the appointments will be the pet, date, location, and description
 * FR4:  The system will save the data gathered into a text file
 
 Nonfunctional Requirements
@@ -101,7 +101,7 @@ Functional Requirements
 * FR5:  User shall log in to the system
 * FR18: User shall select "Add Medical Record"
 * FR19: User shall enter the data related to the medical records
-* FR20: The data for the medical records will be the 
+* FR20: The data for the medical records will be the vaccination, pet, first given, rate of vaccination
 * FR4:  The system will save the data gathered into a text file
 
 Nonfunctional Requirements
