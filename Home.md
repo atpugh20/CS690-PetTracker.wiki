@@ -1,46 +1,76 @@
+# Scenario
+
+### A Day in the Life of Clara
+
+Morning
+
+> Clara pours food into her cat’s bowl and realizes it’s running low. “Didn’t I just buy this a couple of weeks ago?” she wonders. She tries to recall the last time she went to the pet store but can’t remember.
+
+Late Morning
+
+> While brushing her dog, Max, Clara notices he’s due for a grooming appointment soon. She checks her calendar but realizes she forgot to schedule it. “I need a way to track these appointments better,” she thinks.
+
+Lunch
+
+> During lunch, Clara chats with her friend Sarah, who mentions her dog’s recent vet visit. “How do you keep track of Max’s vaccinations?” Sarah asks. Clara admits she struggles to remember which shots he’s had and when the next ones are due.
+
+Afternoon
+
+> Later, Clara gets a reminder from her phone to give her cat her monthly flea treatment. She scrambles to find the medication in her pantry. “If I had an organized system for all of this, it would save so much stress,” she mutters.
+
+Evening
+
+> At the end of the day, Clara reflects on how much she loves her pets but feels overwhelmed by the details of their care. “If I could track their appointments, supplies, and medical records, I’d feel so much more in control,” she resolves.
+
 # Business Requirement
 
-> We create a software that helps Clara to keep track of her pet's necessities.
+We create a software that helps Clara to keep track of her pet's necessities.
 
 # Use Cases
 
-* UC1: Create account
-  * FR1: User shall select create account
+### UC1: Create account
+  * FR1: User shall select "Create Account"
   * FR2: User shall enter the data related to the new account
   * FR3: The data for the account will be username and password
   * FR4: The system will save the data gathered into a text file
 
-* UC2: Add a pet
+### UC2: Add a pet
   * FR5: User shall log in to the system
   * FR6: User shall select "Add a Pet"
   * FR7: User shall enter the data about the pet
   * FR8: The data for the pet will be name, breed, sex, date of birth
   * FR4: The system will save the data gathered into a text file
 
-* UC3: Check upcoming important events
+### UC3: Check upcoming important events
   * FR5:  User shall log in to the system
   * FR9:  User can view next month of events in system
   * FR10: User can choose to view more events
   * FR11: User can edit / delete events
   * FR4:  The system will save the data gathered into a text file
 
-* UC4: Log the pet's appointments
+### UC4: Log the pet's appointments
   * FR5:  User shall log in to the system
-  * FR12: User shall select create appointment
+  * FR12: User shall select "Add Appointment"
   * FR13: User shall enter the data about the appointments
   * FR14: The data for the appointments will be the pet, the date, the location, the appointment type, the appointment description
   * FR4:  The system will save the data gathered into a text file
 
-* UC5: Log the pet's supplies
+### UC5: Log the pet's supplies
   * FR5: User shall log in to the system
-  * FR15: User shall select add supply
+  * FR15: User shall select "Add Supply"
   * FR16: User shall enter the data related to the supply
   * FR17: The data for the supply will be the name, the pet, unit of measurement, the total amount, the rate given, the amount per rate, the purpose for, and the location
   * FR4: The system will save the data gathered into a text file
 
-* UC6: Log the pet's medical records
+### UC6: Log the pet's medical records
   * FR5:  User shall log in to the system
-  * FR18: User shall select add medical records
+  * FR18: User shall select "Add Medical Record"
   * FR19: User shall enter the data related to the medical records
   * FR20: The data for the medical records will be the 
   * FR4:  The system will save the data gathered into a text file
+
+# Constraints
+
+  * Must use .NET Version 8
+  * Must produce a console project for the user interface
+
