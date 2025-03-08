@@ -39,6 +39,7 @@ Functional Requirements
 Nonfunctional Requirements
 * NFR1: The system will require a user to log into an account to access the data
 * NFR2: Creating an account should be simple and take no longer than one minute
+* NFR3: Each username must be unique
 
 ### UC2: Add a pet
 
@@ -50,9 +51,9 @@ Functional Requirements
 * FR4: The system will save the data gathered into a text file
 
 Nonfunctional Requirements
-* NFR3: Data added should only be accessible to authorized users
-* NFR4: The pet data should be available for the appointment, supply, and medical record data sets
-* NFR5: Users should be able to add multiple pets without affecting system performance
+* NFR4: Data added should only be accessible to authorized users
+* NFR5: The pet data should be available for the appointment, supply, and medical record data sets
+* NFR6: Users should be able to add multiple pets without affecting system performance
 
 ### UC3: Check upcoming important events
 
@@ -64,8 +65,8 @@ Functional Requirements
 * FR4:  The system will save the data gathered into a text file
 
 Nonfunctional Requirements
-* NFR6: The events should provide as much useful information as possible while retaining readability
-* NFR7: System should display upcoming events within 1 second of user request
+* NFR7: The events should provide as much useful information as possible while retaining readability
+* NFR8: System should display upcoming events within 1 second of user request
 
 ### UC4: Log the pet's appointments
 
@@ -77,9 +78,9 @@ Functional Requirements
 * FR4:  The system will save the data gathered into a text file
 
 Nonfunctional Requirements
-* NFR3: Data added should only be accessible to authorized users
-* NFR8: The system should allow for unlimited appointments per pet
-* NFR9: The system should allow for multiple appointments per day
+* NFR4: Data added should only be accessible to authorized users
+* NFR9: The system should allow for unlimited appointments per pet
+* NFR10: The system should allow for multiple appointments per day
 
 ### UC5: Log the pet's supplies
 
@@ -91,8 +92,8 @@ Functional Requirements
 * FR4: The system will save the data gathered into a text file
 
 Nonfunctional Requirements
-* NFR3: Data added should only be accessible to authorized users
-* NFR10: The location of the supply should be short and detailed, to ensure easy access
+* NFR4: Data added should only be accessible to authorized users
+* NFR11: The location of the supply should be short and detailed, to ensure easy access
 
 ### UC6: Log the pet's medical records
 
@@ -104,9 +105,9 @@ Functional Requirements
 * FR4:  The system will save the data gathered into a text file
 
 Nonfunctional Requirements
-* NFR3: Data added should only be accessible to authorized users
-* NFR11: Retrieving medical records should not take longer than 2 seconds
-* NFR12: Data should be stored accurately without duplication or loss
+* NFR4: Data added should only be accessible to authorized users
+* NFR12: Retrieving medical records should not take longer than 2 seconds
+* NFR13: Data should be stored accurately without duplication or loss
 
 # Constraints
 * Must use .NET Version 8
