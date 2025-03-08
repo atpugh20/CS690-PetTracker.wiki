@@ -59,55 +59,55 @@ Nonfunctional Requirements
 
 Functional Requirements
 * [FR5: User shall log in to the system](https://github.com/atpugh20/CS690-PetTracker/issues/8)
-* FR9:  User can view next month of events in system
-* FR10: User can choose to view more events
-* FR11: User can edit / delete events
+* [FR9: User can view next month of events in system](https://github.com/atpugh20/CS690-PetTracker/issues/15)
+* [FR10: User can choose to view more events](https://github.com/atpugh20/CS690-PetTracker/issues/16)
+* [FR11: User can edit / delete events](https://github.com/atpugh20/CS690-PetTracker/issues/17)
 * [FR4: The system will save the data gathered into a text file](https://github.com/atpugh20/CS690-PetTracker/issues/4)
 
 Nonfunctional Requirements
-* NFR7: The events should provide as much useful information as possible while retaining readability
-* NFR8: System should display upcoming events within 1 second of user request
+* [NFR7: The events should provide as much useful information as possible while retaining readability](https://github.com/atpugh20/CS690-PetTracker/issues/18)
+* [NFR8: System should display upcoming events within 1 second of user request](https://github.com/atpugh20/CS690-PetTracker/issues/19)
 
 ### UC4: Log the pet's appointments
 
 Functional Requirements
 * [FR5: User shall log in to the system](https://github.com/atpugh20/CS690-PetTracker/issues/8)
-* FR12: User shall select "Add Appointment"
-* FR13: User shall enter the data about the appointments
-* FR14: The data for the appointments will be the pet, date, location, and description
+* [FR12: User shall select "Add Appointment"](https://github.com/atpugh20/CS690-PetTracker/issues/20)
+* [FR13: User shall enter the data about the appointments](https://github.com/atpugh20/CS690-PetTracker/issues/21)
+* [FR14: The data for the appointments will be the pet, date, location, and description](https://github.com/atpugh20/CS690-PetTracker/issues/22)
 * [FR4: The system will save the data gathered into a text file](https://github.com/atpugh20/CS690-PetTracker/issues/4)
 
 Nonfunctional Requirements
 * [NFR4: Data added should only be accessible to authorized users](https://github.com/atpugh20/CS690-PetTracker/issues/12)
-* NFR9: The system should allow for unlimited appointments per pet
-* NFR10: The system should allow for multiple appointments per day
+* [NFR9: The system should allow for unlimited appointments per pet](https://github.com/atpugh20/CS690-PetTracker/issues/23)
+* [NFR10: The system should allow for multiple appointments per day](https://github.com/atpugh20/CS690-PetTracker/issues/24)
 
 ### UC5: Log the pet's supplies
 
 Functional Requirements
 * [FR5: User shall log in to the system](https://github.com/atpugh20/CS690-PetTracker/issues/8)
-* FR15: User shall select "Add Supply"
-* FR16: User shall enter the data related to the supply
-* FR17: The data for the supply will be the name, the pet, unit of measurement, the total amount, the rate given, the amount per rate, the purpose for, and the location
+* [FR15: User shall select "Add Supply"](https://github.com/atpugh20/CS690-PetTracker/issues/25)
+* [FR16: User shall enter the data related to the supply](https://github.com/atpugh20/CS690-PetTracker/issues/26)
+* [FR17: The data for the supply will be the name, the pet, unit of measurement, the total amount, the rate given, the amount per rate, the purpose for, and the location](https://github.com/atpugh20/CS690-PetTracker/issues/27)
 * [FR4: The system will save the data gathered into a text file](https://github.com/atpugh20/CS690-PetTracker/issues/4)
 
 Nonfunctional Requirements
 * [NFR4: Data added should only be accessible to authorized users](https://github.com/atpugh20/CS690-PetTracker/issues/12)
-* NFR11: The location of the supply should be short and detailed, to ensure easy access
+* [NFR11: The location of the supply should be short and detailed, to ensure easy access](https://github.com/atpugh20/CS690-PetTracker/issues/28)
 
 ### UC6: Log the pet's medical records
 
 Functional Requirements
 * [FR5: User shall log in to the system](https://github.com/atpugh20/CS690-PetTracker/issues/8)
-* FR18: User shall select "Add Medical Record"
-* FR19: User shall enter the data related to the medical records
-* FR20: The data for the medical records will be the vaccination, pet, first given, rate of vaccination
+* [FR18: User shall select "Add Medical Record"](https://github.com/atpugh20/CS690-PetTracker/issues/29)
+* [FR19: User shall enter the data related to the medical records](https://github.com/atpugh20/CS690-PetTracker/issues/30)
+* [FR20: The data for the medical records will be the vaccination, pet, first given, rate of vaccination](https://github.com/atpugh20/CS690-PetTracker/issues/31)
 * [FR4: The system will save the data gathered into a text file](https://github.com/atpugh20/CS690-PetTracker/issues/4)
 
 Nonfunctional Requirements
 * [NFR4: Data added should only be accessible to authorized users](https://github.com/atpugh20/CS690-PetTracker/issues/12)
-* NFR12: Retrieving medical records should not take longer than 2 seconds
-* NFR13: Data should be stored accurately without duplication or loss
+* [NFR12: Retrieving medical records should not take longer than 2 seconds](https://github.com/atpugh20/CS690-PetTracker/issues/32)
+* [NFR13: Data should be stored accurately without duplication or loss](https://github.com/atpugh20/CS690-PetTracker/issues/33)
 
 # Constraints
 * Must use .NET Version 8
