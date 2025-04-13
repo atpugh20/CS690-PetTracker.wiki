@@ -59,7 +59,7 @@ Nonfunctional Requirements
 
 Functional Requirements
 * [FR5: User shall log in to the system](https://github.com/atpugh20/CS690-PetTracker/issues/8)
-* [FR9: User can view next month of events in system](https://github.com/atpugh20/CS690-PetTracker/issues/15)
+* [FR9: User can view next 5 events in system](https://github.com/atpugh20/CS690-PetTracker/issues/15)
 * [FR10: User can choose to view more events](https://github.com/atpugh20/CS690-PetTracker/issues/16)
 * [FR11: User can edit / delete events](https://github.com/atpugh20/CS690-PetTracker/issues/17)
 * [FR4: The system will save the data gathered into a text file](https://github.com/atpugh20/CS690-PetTracker/issues/4)
