@@ -4,41 +4,34 @@ This document is to show how to run and use a running application.
 * You can follow the steps in the [deployment document](https://github.com/atpugh20/CS690-PetTracker/wiki/Deployment-Documentation) to run in your local.
 
 ### Usage
-* Select a user ID. This will connect any pets that you add to the ID.
+* Title Screen
+  * You will be prompted to either `Login`, `Create account`, or `Quit`.
 
-  ![image](https://github.com/user-attachments/assets/b2d07367-7271-4e56-942f-db641198e0b6)
+    ![image](https://github.com/user-attachments/assets/a13a2f6d-bd67-466e-8dd6-042f6f8ad748)
 
-* You will be given a menu. You will select the number for the option you would like to select.
+* Log in
+  * If you already have an account, you will select `Login` and enter your username and password. 
+   
+    ![image](https://github.com/user-attachments/assets/00f96123-2243-4436-8410-44cc5f410e40)
 
-  ![image](https://github.com/user-attachments/assets/148045da-c2f6-4e78-9888-ad7f2fa07bce)
+
+* Create Account
+  * To create an account, you will select `Create Account` and choose a unique username, and enter your password twice.
+
+    ![image](https://github.com/user-attachments/assets/f2173361-a635-46cb-95b3-fcf7358661b6)
+
+* Main Menu
+
+  * After logging in, you will be taken to the main menu. From here you will be shown 5 upcoming events based on data you have previously entered. If you have not entered any data yet, the table will be empty.
+
+    ![image](https://github.com/user-attachments/assets/6f00de92-7096-4e55-8e8e-935bf70134ca)
 
 * Add a pet options
-  * You will enter data related to the pet, including their name, breed, sex (char), and birthday (MM/dd/yyyy).
-  
-  
-    ![image](https://github.com/user-attachments/assets/a349d469-ca23-42c5-ab26-2a5ca2f84ee1)
 
 * Add appointment options
-  * You will enter data related to the appointment, including the Pet ID, the type of appointment, the date, the location, and a description.
-    
-    ![image](https://github.com/user-attachments/assets/3d02466f-b359-41af-b691-a471b66f1ce8)
-
 
 * Add supply options
-  * You will enter data related to the supply including the pet ID, the name of the item, the date it was received, the rate of resupply, and the location of the item in the residency.
-    
-    ![image](https://github.com/user-attachments/assets/c1cacc30-ad3c-4a82-a411-2399072add18)
-
 
 * Add medical record options
-  * You will enter data related to the medical record including the pet id, the name of the medication, the date it was initially received, and the rate in which it will be given.
-
-    ![image](https://github.com/user-attachments/assets/3ae4164e-e4aa-4f47-8da5-210f31bfe955)
 
 
-* Each time data is added, short details about each record will be displayed on the screen
-
-  ![image](https://github.com/user-attachments/assets/4f3bfb52-19a5-4d7a-9c70-25355bb29d22)
-
-* Save the data
-  * When the user selects the `5. Quit` option from the menu, the data that is stored in memory will be automatically be saved.
