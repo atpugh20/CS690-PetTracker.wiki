@@ -1,1 +1,20 @@
-Test
+This document explains how to replicate the development environment for this project.
+
+### SDKs and Tools
+
+* Install .NET SDK Version 8 from the official page [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or through packages in your Linux distribution.
+* Install git from the official page [GIT](https://git-scm.com/) or through packages in your Linux distribution.
+
+### Clone the repository to your local machine.
+* Run the following command to clone to your local machine:
+   
+  `git clone https://github.com/atpugh20/CS690-PetTracker`
+
+### Testing
+* Change directories into the solution directory by running `cd PetTracker`.
+
+* Run `dotnet test` to start the tests.
+
+### Running
+* Change directories into the project directory by running `cd PetTracker` twice.
+* Run the program by running the command `dotnet run`.
