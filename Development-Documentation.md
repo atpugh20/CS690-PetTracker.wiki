@@ -33,5 +33,6 @@ This repository is protected, so you cannot directly commit to the main branch. 
 
 * Change directories to the solution directory with `cd PetTracker`
 * Run the command `dotnet publish`
+* Open an integrated terminal for the directory in PetTracker/bin/release/net8.0
 * Run the command `zip -r PetTrackerProject.zip *` to create a zip file of the executables
 * Create a new release in GitHub with the new version number and notes
