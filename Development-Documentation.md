@@ -31,7 +31,7 @@ This repository is protected, so you cannot directly commit to the main branch. 
 
 ## Creating a release
 
-* Change directories to the solution directory
+* Change directories to the solution directory with `cd PetTracker`
 * Run the command `dotnet publish`
 * Run the command `zip -r PetTrackerProject.zip *` to create a zip file of the executables
 * Create a new release in GitHub with the new version number and notes
