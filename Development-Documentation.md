@@ -5,7 +5,7 @@ This document explains how to replicate the development environment for this pro
 * Install .NET SDK Version 8 from the official page [.NET SDK](https://dotnet.microsoft.com/en-us/download/visual-studio-sdks) or through packages in your Linux distribution.
 * Install git from the official page [GIT](https://git-scm.com/) or through packages in your Linux distribution.
 
-### Clone the repository to your local machine.
+### Clone the repository
 * Run the following command to clone to your local machine:
    
   `git clone https://github.com/atpugh20/CS690-PetTracker`
