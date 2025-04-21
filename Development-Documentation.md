@@ -18,3 +18,13 @@ This document explains how to replicate the development environment for this pro
 ### Running
 * Change directories into the project directory by running `cd PetTracker` twice.
 * Run the program by running the command `dotnet run`.
+
+### Development
+
+This repository is protected, so you cannot directly commit to the main branch. Please follow the following steps to contribute to the project:
+
+* Create a branch
+* Make your changes
+* Run the tests locally and ensure that they pass
+* Commit / Push your branch
+* Create a pull request to be reviewed
